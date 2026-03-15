@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакт - Истории от Трявна</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Малко допълнителни стилове само за формата */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .contact-form input, .contact-form textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .contact-form button {
+            background: #8e6d45;
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .contact-form button:hover {
+            background: #bc8f5f;
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header" style="background: rgba(40, 30, 20, 0.95); position: relative; padding: 15px 0;">
+        <div class="logo">Истории от Трявна</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="zabelejitelnosti.html">Забележителности</a></li>
+                <li><a href="svobodno-vreme.html">Свободно време</a></li>
+                <li><a href="subitiya.html">Местни събития</a></li>
+                <li><a href="kontakt.html">Контакт</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="max-width: 600px; margin: 50px auto; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <h1 style="font-family: 'Playfair Display', serif; text-align: center;">Пишете ни</h1>
+        <p style="text-align: center;">Имате въпрос или искате да ни разкажете вашата история за Трявна? Попълнете формата по-долу.</p>
+        
+        <form class="contact-form">
+            <input type="text" placeholder="Вашето име" required>
+            <input type="email" placeholder="Вашият имейл" required>
+            <textarea rows="5" placeholder="Вашето съобщение" required></textarea>
+            <button type="submit">Изпрати съобщение</button>
+        </form>
+
+        <div style="margin-top: 30px; text-align: center; border-top: 1px solid #eee; padding-top: 20px;">
+            <p><strong>Адрес:</strong> гр. Трявна, ул. "Ангел Кънчев" 1</p>
+            <p><strong>Телефон:</strong> +359 888 123 456</p>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+/* Настройки на шрифтове и цветове */
+:root {
+    --primary-color: #bc8f5f;
+    --dark-color: #8e6d45;
+    --bg-color: #fdfaf5;
+    --text-color: #444;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header & Nav */
+header {
+    position: absolute;
+    top: 0; width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+    z-index: 100;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section-divider {
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    line-height: 0.1em;
+    margin: 40px 0 60px;
+}
+
+.section-divider span {
+    background: var(--bg-color);
+    padding: 0 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+/* Grid System */
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+}
+
+.card {
+    background: none;
+}
+
+.card-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.view-all-container {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.btn-all {
+    background: var(--dark-color);
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+/* --- ANIMATION STYLES --- */
+.card-hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease-out;
+}
+
+.card-revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
